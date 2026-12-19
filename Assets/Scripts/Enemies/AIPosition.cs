@@ -69,7 +69,7 @@ public class AIPosition : MonoBehaviour
             if (_state.CurrentState != EnemyStates.Jump)
                 _state.CurrentState = EnemyStates.Jump;
         }
-        else if (!isGroundInYourFront && isGrounded)
+        else if ((!isGroundInYourFront && isGrounded) || (isWallInYourFront && isGrounded))
             _theChangeFace();
     }
 
