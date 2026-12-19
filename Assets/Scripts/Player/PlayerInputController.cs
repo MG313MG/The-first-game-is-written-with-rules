@@ -1,7 +1,7 @@
 using UnityEngine;
 using System;
 
-public enum PlayerState { Idle, Walk, Jump, Fall, Dash, Attak, Defend, Heal, Hurt, Dead }
+public enum PlayerState { Idle, Walk, Jump, Fall, Dash, Attak, Defend, Heal, Hurt, Dead}
 
 public class PlayerInputController : MonoBehaviour
 {

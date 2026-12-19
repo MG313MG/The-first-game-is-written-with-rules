@@ -27,6 +27,8 @@ public class AIPosition : MonoBehaviour
     private float _wallDistance;
     [SerializeField]
     private float _playerDistance;
+    [SerializeField]
+    private float _jumpDistance;
 
     [Space(5)]
     [Header("Position layers")]
@@ -62,10 +64,13 @@ public class AIPosition : MonoBehaviour
     void Update()
     {
         _theCheckPosition();
-        if ((!isGroundInYourFront && isGrounded) || isWallInYourFront)
+        if (IsPlayerVisible() && PlayerDistance <= _jumpDistance && !isGroundInYourFront)
+        {
+            if (_state.CurrentState != EnemyStates.Jump)
+                _state.CurrentState = EnemyStates.Jump;
+        }
+        else if (!isGroundInYourFront && isGrounded)
             _theChangeFace();
-        if (Input.GetKey(KeyCode.E) && IsPlayerVisible())
-            print("Is player");
     }
 
     private void _theCheckPosition()
