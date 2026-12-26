@@ -2483,6 +2483,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1479755518}
   - component: {fileID: 1479755517}
+  - component: {fileID: 1479755533}
   - component: {fileID: 1479755530}
   - component: {fileID: 1479755529}
   - component: {fileID: 1479755527}
@@ -3000,6 +3001,19 @@ MonoBehaviour:
   _defend: {fileID: 0}
   _hurt: {fileID: 0}
   _die: {fileID: 0}
+--- !u!114 &1479755533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479755514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcf5c62975859fc47b65f99cecc4bd6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AttackExecutor
+  _damage: 10
 --- !u!1 &1494844449
 GameObject:
   m_ObjectHideFlags: 0
@@ -3466,6 +3480,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1697804594}
   - component: {fileID: 1697804593}
+  - component: {fileID: 1697804601}
+  - component: {fileID: 1697804600}
   - component: {fileID: 1697804599}
   - component: {fileID: 1697804596}
   - component: {fileID: 1697804595}
@@ -3783,6 +3799,33 @@ MonoBehaviour:
   _state: 0
   _attackLevel: 0
   _attackNumber: 4
+--- !u!114 &1697804600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697804589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dbce147cc9f5584487b6b6b5003e76a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthHandler
+  _currentHealth: 50
+  MaxHealth: 50
+--- !u!114 &1697804601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697804589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcf5c62975859fc47b65f99cecc4bd6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AttackExecutor
+  _damage: 10
 --- !u!1 &1883573784
 GameObject:
   m_ObjectHideFlags: 0
